@@ -1,0 +1,21 @@
+# Pruebas - ParqueFauna
+## Tabla de casos de prueba
+
+| # | Escenario / Prueba | Entrada de ejemplo | Resultado esperado | Resultado obtenido | Estado |
+|---|---|---|---|---|---|
+| 1 | Registrar animal válido | Opción `1`, tipo `1` (Águila), ID `1`, nombre `"Cóndor"`, edad `5`, peso `12.5`, energía `100`, hábitat `"Andes"`, alimentos `2`, envergadura `2.8` | Animal registrado en el parque y clasificado en sus colecciones correspondientes | Mostró mensaje de registro exitoso; el animal apareció al listar todos (`opción 2`) y al consultar voladores (`opción 9`, subopción `1`). | PASS |
+| 2 | ID duplicado | Registrar otro animal con ID `1` | Mensaje de error/aviso indicando que el ID ya existe; no se registra | Mostró aviso indicando que ya existe un animal con el ID `1` y mantuvo el conteo de animales sin cambios. | PASS |
+| 3 | Edad negativa | Registrar o modificar animal con edad `-1` | Excepción/mensaje de validación por edad inválida | Mostró aviso de validación por edad inválida y no guardó el valor negativo. | PASS |
+| 4 | Peso negativo | Registrar o modificar animal con peso `-4.0` | Excepción/mensaje de validación por peso inválido | Mostró aviso de validación por peso inválido y no guardó el valor negativo. | PASS |
+| 5 | Buscar ID inexistente | Opción `3`, ID `999` | Indica que no se encontró un animal con ese ID | Informó que no se encontró ningún animal registrado con el ID `999`. | PASS |
+| 6 | Opción inválida en menú | Opción `99` o `-5` en menú principal | Muestra mensaje de opción inválida y vuelve al menú | Mostró mensaje de opción inválida y volvió a desplegar el menú principal sin cerrar el programa. | PASS |
+| 7 | Actividad con energía suficiente | Animal volador con energía `100` ejecuta `volar` (`-15`) | Ejecuta la acción y su energía queda en `85` | Ejecutó la actividad de vuelo y al consultar la información del animal su energía quedó en `85`. | PASS |
+| 8 | Capacidad no soportada | Animal sin `Volador` (ej. elefante o perro) intenta `volar` | Informa que la capacidad no es soportada; no lanza excepción fatal | Informó que el animal no soporta la capacidad de volar y regresó al menú sin errores. | PASS |
+| 9 | Energía insuficiente | Animal con energía `5` intenta actividad que requiere `10` | Informa energía insuficiente; no ejecuta la acción ni deja energía negativa | Informó que la energía es insuficiente y conservó la energía en `5` sin ejecutar la actividad. | PASS |
+| 10 | Alimentar sin parámetros | Opción `11` (estándar `+20`) con energía `90` | Energía sube hasta el tope `100` (`min(100, 90 + 20)`) e incrementa alimentos | Aumentó la energía hasta el máximo de `100` e incrementó el contador de alimentaciones. | PASS |
+| 11 | Descansar por minutos | Opción `12` (`30` minutos, `+1` por min) con energía `80` | Energía sube hasta el tope `100` (`min(100, 80 + 30)`) | Incrementó la energía hasta el tope de `100` sin exceder el límite permitido. | PASS |
+| 12 | Duplicar animal | Opción `13`, ID original `1`, nuevo ID `2` | Crea copia independiente con ID `2` y la registra en el parque | Creó y registró un nuevo animal con ID `2` y los atributos copiados del animal con ID `1`. | PASS |
+| 13 | Independencia de la copia | Modificar nombre/hábitat/energía del animal con ID `2` | Solo cambia el animal `2`; el animal `1` conserva sus datos originales | Se actualizaron los datos del animal con ID `2` y el animal con ID `1` mantuvo intactos sus datos originales. | PASS |
+| 14 | Eliminar animal | Opción `6`, eliminar un ID existente | Se quita del `HashMap`, de `animales` y de las listas de capacidades | Eliminó el animal; ya no aparece al buscar por ID, al listar todos ni en su lista de capacidad. | PASS |
+| 15 | Varias capacidades | Opción `14` con animales que implementen `>= 2` interfaces | Lista únicamente los animales con 2 o más capacidades | Mostró solo los animales que implementan dos o más interfaces de capacidad, con su cantidad correspondiente. | PASS |
+| 16 | Estadísticas sin animales | Opción `15` cuando el parque está vacío | Muestra totales en `0` y mensaje de sin datos sin lanzar errores | Mostró total de animales `0`, conteos de capacidades en `0` y aviso de sin datos sin lanzar excepciones. | PASS |

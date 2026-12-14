@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="85df6a9d-2bb2-48a8-8fda-f878571a046f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/diagramas/UML.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentacion/matriz_capacidades.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentacion/pruebas.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Buceador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Caminante.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Corredor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Nadador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Trepador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/contratos/Volador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Aguila.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Ave.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Avestruz.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Cisne.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Cocodrilo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Cuy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Delfin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Elefante.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Flamenco.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Foca.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Ganso.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Gato.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Guepardo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Hipopotamo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Invertebrado.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Jaguar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Koala.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Loro.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Mamifero.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Mono.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Murcielago.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Nutria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Orca.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Pato.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Pelicano.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Perro.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Pez.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Pinguino.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Pulpo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Reptil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/Tiburon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/modelo/TortugaTerrestre.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/servicios/ParqueFauna.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NNnNEDSmKsTBndY3brIEFykTOL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Luis Morán EPN/POO/parqueFauna/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="ParqueFauna" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="ParqueFauna" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33813.120" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.33813.120" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="85df6a9d-2bb2-48a8-8fda-f878571a046f" name="Changes" comment="" />
+      <created>1797096351947</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797096351947</updated>
+      <workItem from="1797096353942" duration="1183000" />
+      <workItem from="1797097716760" duration="9464000" />
+      <workItem from="1797185506862" duration="28055000" />
+      <workItem from="1797222727031" duration="3799000" />
+      <workItem from="1797226560453" duration="694000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
